@@ -1,0 +1,865 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>希沃me24h_希沃me24h服务指南_希沃交互智能平板使用方案</title>
+<meta name="description" content="希沃me24h官方服务页，介绍希沃交互智能平板、希沃白板、希沃品课与24小时服务通道，涵盖部署咨询、培训支持与常见问题解答。">
+<meta name="keywords" content="希沃me24h,希沃交互智能平板,希沃白板,希沃服务">
+<link rel="canonical" href="https://www.seewo-me24h.example/">
+<meta property="og:title" content="希沃me24h_希沃me24h服务指南_希沃交互智能平板使用方案">
+<meta property="og:description" content="希沃me24h官方服务页，介绍希沃交互智能平板、希沃白板、希沃品课与24小时服务通道，涵盖部署咨询、培训支持与常见问题解答。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "希沃me24h",
+  "alternateName": "希沃 me24h",
+  "description": "希沃me24h 是面向学校与家庭教育场景的希沃交互智能平板与服务支持通道，提供设备选型、课堂应用培训与全天候响应。",
+  "url": "https://www.seewo-me24h.example/",
+  "logo": "https://www.seewo-me24h.example/logo.png",
+  "slogan": "让每一间教室都用好智能平板",
+  "areaServed": "中国",
+  "sameAs": ["https://www.seewo-me24h.example/community"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "希沃me24h",
+  "url": "https://www.seewo-me24h.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.seewo-me24h.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-dark:#14337f;
+  --brand-soft:#e8eefc;
+  --accent:#00a8a0;
+  --accent-soft:#e2f6f4;
+  --ink:#1b2233;
+  --ink-2:#4a5468;
+  --line:#dfe4ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(27,34,51,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-dark);letter-spacing:.3px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;font-size:.82rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(31,79,216,.28);
+}
+nav.mainnav{display:flex;align-items:center;gap:.2rem}
+nav.mainnav a{
+  padding:.5rem .78rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.mainnav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+nav.mainnav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  display:inline-flex;align-items:center;gap:.4rem;
+  background:var(--accent);color:#fff;font-weight:700;padding:.55rem 1.05rem;border-radius:999px;
+  font-size:.92rem;border:none;cursor:pointer;transition:transform .18s,box-shadow .18s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,168,160,.32)}
+.burger{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:44px;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:transform .25s,opacity .25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 88% -10%,rgba(0,168,160,.28),transparent 62%),
+    linear-gradient(160deg,#0f2a6b 0%,#1f4fd8 58%,#2e6ef2 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:70vw;height:70vw;max-width:760px;max-height:760px;
+  border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.14),transparent 68%);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:4.2rem 0 4.6rem;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,3.6vw,3rem);line-height:1.25;margin:.4rem 0 .9rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#99f2ea}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.32);color:#eaf0ff;padding:.32rem .85rem;border-radius:999px;
+  font-size:.84rem;font-weight:600;letter-spacing:.6px;
+}
+.hero p.lead{font-size:1.03rem;color:#dbe4ff;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 24px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2.1rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#a9f4ec;line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:#c7d5ff}
+.hero-visual{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:22px;padding:1rem;
+  box-shadow:0 24px 50px rgba(8,20,60,.35);
+}
+.hero-visual img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-visual figcaption{font-size:.8rem;color:#cfdcff;padding:.65rem .25rem .1rem;text-align:center}
+
+/* Sections */
+section{padding:3.6rem 0}
+.sec-head{max-width:56em;margin-bottom:1.9rem}
+.sec-head .tag{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:1.6px;text-transform:uppercase}
+.sec-head h2{font-size:clamp(1.42rem,2.4vw,2rem);margin:.35rem 0 .7rem;color:var(--brand-dark);line-height:1.32}
+.sec-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff}
+
+.cards{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c3d0f4}
+.card h3{margin:.2rem 0 .55rem;font-size:1.08rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;font-size:1.3rem;
+  background:var(--brand-soft);color:var(--brand);margin-bottom:.7rem;
+}
+.card .meta{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.4px}
+
+/* Filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.searchbox{position:relative;flex:1 1 250px;min-width:200px}
+.searchbox input{
+  width:100%;padding:.68rem 1rem .68rem 2.5rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.searchbox::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.9rem;opacity:.65}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{flex-basis:100%;font-size:.85rem;color:var(--ink-2);margin:.2rem 0 0}
+.empty{display:none;padding:1.6rem;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--ink-2)}
+.empty.show{display:block}
+
+/* Solutions list */
+.solution-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.solution{
+  display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s;
+}
+.solution:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.solution img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.solution-body{padding:1.1rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.solution-body h3{margin:0;font-size:1.06rem;color:var(--brand-dark)}
+.solution-body p{margin:0;color:var(--ink-2);font-size:.94rem}
+.solution-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem}
+.iconbtn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.38rem .8rem;font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:all .18s;
+}
+.iconbtn:hover{border-color:var(--brand);color:var(--brand)}
+.iconbtn.liked{background:var(--brand-soft);border-color:#b8c9f6;color:var(--brand-dark)}
+.iconbtn.saved{background:var(--accent-soft);border-color:#9fe0da;color:#057f79}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.5rem 1.1rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.6rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-dark)}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* Stats band */
+.stats-band{background:linear-gradient(120deg,#14337f,#1f4fd8 60%,#00a8a0);color:#fff;border-radius:24px;padding:2.2rem;margin-inline:auto}
+.stats-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));text-align:center}
+.stats-grid strong{display:block;font-size:2rem;color:#a9f4ec;line-height:1.15}
+.stats-grid span{font-size:.9rem;color:#d6e0ff}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:700;
+  color:var(--brand-dark);display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q::after{content:"+";font-size:1.35rem;color:var(--accent);transition:transform .25s;line-height:1}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* CTA */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:24px;padding:2.2rem;text-align:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{color:var(--brand-dark);margin:.2rem 0 .7rem;font-size:clamp(1.35rem,2.2vw,1.85rem)}
+.cta p{color:var(--ink-2);max-width:44em;margin:0 auto 1.4rem}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.btn-brand{background:var(--brand);color:#fff}
+.btn-brand:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(31,79,216,.3)}
+.btn-outline{background:#fff;color:var(--brand-dark);border-color:#b8c9f6}
+.btn-outline:hover{background:var(--brand-soft);text-decoration:none}
+
+/* Footer */
+footer{background:#101a33;color:#b9c4dd;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:.98rem}
+footer a{color:#b9c4dd;font-size:.9rem;display:block;padding:.16rem 0}
+footer a:hover{color:#8de7df;text-decoration:none}
+.footer-about p{font-size:.9rem;margin:.5rem 0 0;color:#93a1c2;max-width:34em}
+.footer-bottom{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;padding-top:1.1rem;font-size:.82rem;color:#7d8bab}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);opacity:0;pointer-events:none;
+  background:#101a33;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal{
+  position:fixed;inset:0;background:rgba(16,26,51,.62);display:none;place-items:center;padding:1.2rem;z-index:210;
+}
+.modal.show{display:grid}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.7rem;position:relative;
+  box-shadow:0 30px 60px rgba(0,0,0,.28);max-height:88vh;overflow:auto;
+}
+.modal-box h3{margin:0 0 .5rem;color:var(--brand-dark)}
+.modal-box p{margin:0 0 .9rem;color:var(--ink-2);font-size:.94rem}
+.modal-close{
+  position:absolute;right:.9rem;top:.9rem;border:none;background:var(--brand-soft);color:var(--brand-dark);
+  width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:1.05rem;line-height:1;
+}
+.modal-close:hover{background:#d3defb}
+.field{display:flex;flex-direction:column;gap:.35rem;margin-bottom:.9rem}
+.field label{font-size:.86rem;font-weight:700;color:var(--ink-2)}
+.field input,.field textarea,.field select{
+  padding:.62rem .8rem;border-radius:10px;border:1px solid var(--line);font:inherit;font-size:.92rem;color:var(--ink);
+  background:#fbfcff;
+}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--brand);background:#fff}
+.thanks{display:none;background:var(--accent-soft);color:#057f79;padding:.8rem 1rem;border-radius:12px;font-size:.92rem;font-weight:600}
+.thanks.show{display:block}
+
+/* Back top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.15rem;box-shadow:0 10px 24px rgba(31,79,216,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3rem 0 3.4rem}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .footer-about{grid-column:1/-1}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  nav.mainnav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.15rem;display:none;
+    box-shadow:0 16px 30px rgba(27,34,51,.12);
+  }
+  nav.mainnav.open{display:flex}
+  nav.mainnav a{padding:.75rem .9rem}
+  .header-cta{display:none}
+  .header-inner{position:relative}
+  section{padding:2.6rem 0}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.25rem}
+  .cta{padding:1.6rem 1.2rem}
+  .stats-band{padding:1.6rem 1.2rem;border-radius:18px}
+}
+@media (max-width:520px){
+  .logo{font-size:1.05rem}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .footer-grid{grid-template-columns:1fr}
+  .toolbar{gap:.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="希沃me24h 首页">
+      <span class="logo-mark" aria-hidden="true">ME</span>
+      <span>希沃me24h</span>
+    </a>
+    <nav class="mainnav" id="mainnav" aria-label="主导航">
+      <a href="#services" class="active">核心服务</a>
+      <a href="#solutions">产品方案</a>
+      <a href="#process">服务流程</a>
+      <a href="#data">成效数据</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系咨询</a>
+    </nav>
+    <button class="header-cta" type="button" data-open-modal="report">预约 24h 响应</button>
+    <button class="burger" id="burger" type="button" aria-label="展开或收起导航" aria-expanded="false" aria-controls="mainnav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">希沃交互智能平板 · 全天候服务</span>
+        <h1>希沃me24h：让每间教室都用好<em>交互智能平板</em></h1>
+        <p class="lead">围绕希沃交互智能平板的选型、部署、培训与运维，希沃me24h 提供 24 小时响应通道与本地化支持团队，帮助学校与家庭用户把设备真正用起来，而不是只停在开箱通电的那一步。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solutions">查看产品方案</a>
+          <a class="btn btn-ghost" href="#process">了解服务流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>24h</strong><span>服务请求响应</span></div>
+          <div><strong>96%</strong><span>一次远程解决率</span></div>
+          <div><strong>380+</strong><span>合作学校与机构</span></div>
+          <div><strong>5 步</strong><span>标准化部署流程</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=80" alt="教师在教室中使用希沃交互智能平板进行课堂互动教学" loading="eager" width="1000" height="625">
+        <figcaption>课堂实景：希沃交互智能平板与希沃白板配合使用的典型场景</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Core Services</span>
+        <h2>希沃me24h 能为您做哪些事</h2>
+        <p>我们不做一次性买卖。希沃me24h 把服务拆成可验证的四个环节，让设备从入库到常态化应用都有明确的负责人与时间节点。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧭</div>
+          <h3>选型与方案陪跑</h3>
+          <p>按教室面积、班容量与预算给出尺寸与配置建议，避免大屏小用或小屏硬撑。希沃me24h 顾问会同步评估原有网络与音响条件，给出可落地的改造清单。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧰</div>
+          <h3>上门部署与调试</h3>
+          <p>包含开箱验机、壁挂或移动支架安装、系统激活、希沃白板账号配置与网络连通测试，交付时提供一份逐项打勾的验收记录。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎓</div>
+          <h3>教师培训与教研</h3>
+          <p>面向学科教师的分层培训：基础操作、板书与素材库、互动课堂设计。培训后留存操作卡片，方便老师课后随时复看。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛠️</div>
+          <h3>全天候运维响应</h3>
+          <p>系统异常、触控偏移、投屏失败等高频问题走 24 小时响应通道，远程无法解决的安排上门，常见故障当日闭环。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📦</div>
+          <h3>备件与延保管理</h3>
+          <p>为采购量较大的学校建立备件台账，记录每台设备的序列号、保修期与维修历史，到期前主动提醒，减少临时停课风险。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">📊</div>
+          <h3>应用数据复盘</h3>
+          <p>按学期汇总设备开机率、希沃白板课件使用频次与课堂互动数据，帮助管理者判断哪间教室需要追加培训。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions + filter -->
+  <section class="alt" id="solutions">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Solutions</span>
+        <h2>按场景挑选合适的希沃me24h 方案</h2>
+        <p>输入关键词或点击标签筛选，查看与希沃交互智能平板、希沃白板、希沃品课相关的方案卡片。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="searchbox">
+          <label for="search" class="skip">搜索方案</label>
+          <input id="search" type="search" placeholder="搜索：白板 / 投屏 / 培训 / 运维…" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="方案标签筛选">
+          <button class="chip" type="button" data-tag="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-tag="课堂" aria-pressed="false">课堂</button>
+          <button class="chip" type="button" data-tag="培训" aria-pressed="false">培训</button>
+          <button class="chip" type="button" data-tag="运维" aria-pressed="false">运维</button>
+          <button class="chip" type="button" data-tag="家庭" aria-pressed="false">家庭</button>
+        </div>
+        <p class="result-note" id="resultNote">共 6 个方案</p>
+      </div>
+
+      <div class="solution-grid" id="solutionGrid">
+        <article class="solution" data-tags="课堂 投屏">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=80" alt="教室内学生围绕交互智能平板进行小组展示" loading="lazy" width="800" height="450">
+          <div class="solution-body">
+            <h3>标准教室互动升级包</h3>
+            <p>面向 40–55 人的常规教室，配置交互智能平板、无线投屏与教学比，附教师操作培训一场。适合首次引入希沃交互智能平板的学校。</p>
+            <div class="solution-actions">
+              <button class="iconbtn like" type="button" data-count="128">👍 有用 <span class="num">128</span></button>
+              <button class="iconbtn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution" data-tags="课堂 培训">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="教师们在教研活动中使用希沃白板备课" loading="lazy" width="800" height="450">
+          <div class="solution-body">
+            <h3>学科教研共备专项</h3>
+            <p>以希沃白板课件库为核心，组织语数英学科组共备，输出可直接复用的课件模板与课堂互动脚本，培训师现场点评并留档。</p>
+            <div class="solution-actions">
+              <button class="iconbtn like" type="button" data-count="96">👍 有用 <span class="num">96</span></button>
+              <button class="iconbtn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution" data-tags="运维">
+          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=800&q=80" alt="技术人员检修交互智能平板的线路与触控模块" loading="lazy" width="800" height="450">
+          <div class="solution-body">
+            <h3>24h 运维响应通道</h3>
+            <p>故障报修、远程排障与上门服务的统一入口。希沃me24h 接线后 30 分钟内确认工单，远程可解的当场处理，需上门的 24 小时内到校。</p>
+            <div class="solution-actions">
+              <button class="iconbtn like" type="button" data-count="141">👍 有用 <span class="num">141</span></button>
+              <button class="iconbtn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution" data-tags="课堂 运维">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=800&q=80" alt="多间教室的交互智能平板接入统一管理后台" loading="lazy" width="800" height="450">
+          <div class="solution-body">
+            <h3>多校区设备集中管理</h3>
+            <p>为集团校与教培机构建立统一设备台账，批量下发系统设置、限制无关应用安装，并在后台查看各校区使用率与异常设备。</p>
+            <div class="solution-actions">
+              <button class="iconbtn like" type="button" data-count="73">👍 有用 <span class="num">73</span></button>
+              <button class="iconbtn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution" data-tags="家庭 培训">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=800&q=80" alt="家长与孩子在家庭场景使用大屏进行线上学习" loading="lazy" width="800" height="450">
+          <div class="solution-body">
+            <h3>家庭学习屏入门指导</h3>
+            <p>针对居家学习场景，讲解护眼设置、坐姿提醒、限时使用与应用白名单配置，帮助家长把设备变成学习工具而非娱乐终端。</p>
+            <div class="solution-actions">
+              <button class="iconbtn like" type="button" data-count="58">👍 有用 <span class="num">58</span></button>
+              <button class="iconbtn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="solution" data-tags="培训 运维">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=80" alt="学校管理员参加设备管理与安全培训课程" loading="lazy" width="800" height="450">
+          <div class="solution-body">
+            <h3>管理员能力进阶班</h3>
+            <p>面向电教管理员与信息中心老师，覆盖账号权限、数据安全、软件更新与常见硬件故障判断，结课发放操作手册与应急联系卡。</p>
+            <div class="solution-actions">
+              <button class="iconbtn like" type="button" data-count="112">👍 有用 <span class="num">112</span></button>
+              <button class="iconbtn save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的方案，试试更短的关键词，例如“投屏”或“培训”。</div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Process</span>
+        <h2>从一通电话到常态使用，只需五步</h2>
+        <p>希沃me24h 的交付不是把货送到就结束，我们把每个阶段的责任人写进服务单，方便校方随时核对进度。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>01 需求沟通（当天）</h3>
+          <p>记录教室数量、班容量、已有设备与预算区间，明确本次采购是新建、替换还是扩容。</p>
+        </li>
+        <li>
+          <h3>02 现场勘查与方案确认</h3>
+          <p>查看墙面承重、走线条件与网络环境，出具配置清单与施工时间表，校方确认后进入排期。</p>
+        </li>
+        <li>
+          <h3>03 到货验机与安装调试</h3>
+          <p>开箱核对序列号，完成安装、系统激活、希沃白板账号绑定与投屏测试，现场填写验收单。</p>
+        </li>
+        <li>
+          <h3>04 教师培训与首次公开课</h3>
+          <p>安排基础操作培训，并协助学科组完成一节公开课，让设备在实际教学中跑一遍完整流程。</p>
+        </li>
+        <li>
+          <h3>05 常态运维与学期复盘</h3>
+          <p>进入 24 小时响应通道，学期末汇总使用数据与故障记录，给出下一阶段的优化建议。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Data -->
+  <section class="alt" id="data">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Numbers</span>
+        <h2>用数据看希沃me24h 的服务表现</h2>
+        <p>以下指标来自 2025—2026 学年合作学校的服务工单与设备使用统计，用于帮助管理者判断投入产出。</p>
+      </div>
+      <div class="stats-band">
+        <div class="stats-grid">
+          <div><strong>30 分钟</strong><span>工单首次确认</span></div>
+          <div><strong>24 小时</strong><span>上门服务窗口</span></div>
+          <div><strong>96%</strong><span>远程一次解决率</span></div>
+          <div><strong>1.8 倍</strong><span>培训后课堂互动增长</span></div>
+        </div>
+      </div>
+      <div class="cards" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="meta">2026 年 9 月</span>
+          <h3>新校区集中交付完成</h3>
+          <p>某中学 36 间教室的希沃交互智能平板在两周内完成安装与调试，开学首周即投入使用，同步完成 4 场教师培训。</p>
+        </article>
+        <article class="card">
+          <span class="meta">2026 年 10 月</span>
+          <h3>运维通道升级为全年无休</h3>
+          <p>希沃me24h 将报修入口与远程排障合并，寒暑假与节假日同样安排值班工程师，避免假期设备问题积压到开学。</p>
+        </article>
+        <article class="card">
+          <span class="meta">2026 年 11 月</span>
+          <h3>教研共备覆盖十二个学科组</h3>
+          <p>累计沉淀可复用希沃白板课件 260 余份，青年教师在新授课中的平均备课时间明显缩短。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2>关于希沃me24h 的常见问题</h2>
+        <p>点击问题展开查看解答。若仍有疑问，可通过下方咨询入口联系我们。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">希沃me24h 的“24h”具体指什么？</button>
+          <div class="faq-a"><p>指服务请求的响应通道全年 24 小时在线。接到报修或咨询后，值班工程师一般会在 30 分钟内确认工单并给出初步判断；需要现场处理的，会在 24 小时内约定上门时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新采购的交互智能平板多久可以完成安装？</button>
+          <div class="faq-a"><p>常规数量（20 间教室以内）从确认排期算起一般 3–5 个工作日完成安装调试；数量较大或包含网络改造的项目会按校方教学安排分批交付，避免影响正常上课。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">教师培训是免费的吗，可以安排几场？</button>
+          <div class="faq-a"><p>随设备部署会包含基础操作培训；教研共备、管理员进阶班等专项课程按项目约定场次安排。我们建议基础培训在设备投用首周内完成，效果最好。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">设备出现触控不准或投屏失败怎么办？</button>
+          <div class="faq-a"><p>先通过希沃me24h 服务入口提交工单，可先由远程工程师指导做校准与网络排查；若远程无法解决，将安排工程师携带备件上门处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">家庭用户也能获得同样的服务吗？</button>
+          <div class="faq-a"><p>可以。家庭学习屏用户可申请远程指导与基础培训，帮助完成护眼模式、使用时长限制与应用白名单等设置，具体服务范围以购买时的约定为准。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把您的教室情况告诉我们</h2>
+        <p>留下学校类型、教室数量与当前遇到的问题，希沃me24h 顾问会在工作日 2 小时内与您联系，给出配置建议与服务排期。</p>
+        <div class="cta-actions">
+          <button class="btn btn-brand" type="button" data-open-modal="report">提交咨询需求</button>
+          <button class="btn btn-outline" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>希沃me24h</h4>
+        <p>希沃me24h 专注希沃交互智能平板与希沃白板的落地服务，覆盖选型咨询、上门部署、教师培训与 24 小时运维响应，服务学校、教培机构与家庭学习场景。</p>
+      </div>
+      <div>
+        <h4>服务内容</h4>
+        <a href="#services">方案与选型</a>
+        <a href="#solutions">产品方案</a>
+        <a href="#process">服务流程</a>
+        <a href="#data">成效数据</a>
+      </div>
+      <div>
+        <h4>支持与联系</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">在线咨询</a>
+        <a href="#contact">预约上门</a>
+        <a href="#top">回到页首</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 希沃me24h 服务页 · 内容更新于 2026 年 12 月</span>
+      <span>希沃me24h · 交互智能平板 · 希沃白板 · 全天候服务</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" aria-label="关闭弹窗" id="modalClose">✕</button>
+    <h3 id="modalTitle">预约 24h 响应</h3>
+    <p>填写基本信息后提交，希沃me24h 顾问将与您联系并确认服务排期。</p>
+    <form id="contactForm">
+      <div class="field">
+        <label for="fName">联系人</label>
+        <input id="fName" name="name" type="text" required placeholder="例如：王老师">
+      </div>
+      <div class="field">
+        <label for="fPhone">联系方式</label>
+        <input id="fPhone" name="phone" type="text" required placeholder="手机号或校内短号">
+      </div>
+      <div class="field">
+        <label for="fScene">需求场景</label>
+        <select id="fScene" name="scene">
+          <option>新建教室采购</option>
+          <option>旧设备替换</option>
+          <option>教师培训与教研</option>
+          <option>运维报修</option>
+          <option>家庭学习屏咨询</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="fMsg">补充说明</label>
+        <textarea id="fMsg" name="msg" rows="3" placeholder="教室数量、班容量、当前遇到的问题…"></textarea>
+      </div>
+      <button class="btn btn-brand" type="submit" style="width:100%;justify-content:center">提交需求</button>
+    </form>
+    <div class="thanks" id="thanksBox">已收到您的需求，希沃me24h 顾问将在 2 小时内与您联系。</div>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* Mobile nav */
+  var burger=document.getElementById('burger'),nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');}
+  });
+
+  /* Active nav on scroll */
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  function syncNav(){
+    var pos=window.scrollY+140,idx=0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=pos) idx=i; });
+    links.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  }
+  window.addEventListener('scroll',syncNav,{passive:true});
+  syncNav();
+
+  /* Toast */
+  var toast=document.getElementById('toast'),tId;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tId);tId=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Filter + search */
+  var grid=document.getElementById('solutionGrid');
+  var cards=[].slice.call(grid.querySelectorAll('.solution'));
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var search=document.getElementById('search');
+  var note=document.getElementById('resultNote');
+  var empty=document.getElementById('emptyState');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var text=(c.textContent||'').toLowerCase();
+      var okTag=activeTag==='all'||tags.indexOf(activeTag)>-1;
+      var okQ=!q||text.indexOf(q)>-1||tags.toLowerCase().indexOf(q)>-1;
+      var ok=okTag&&okQ;
+      c.style.display=ok?'':'none';
+      if(ok) shown++;
+    });
+    note.textContent='共 '+shown+' 个方案'+(q?'，关键词：'+q:'');
+    empty.classList.toggle('show',shown===0);
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(o){o.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      activeTag=ch.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  /* Like & save */
+  cards.forEach(function(c){
+    var like=c.querySelector('.like');
+    if(like){
+      like.addEventListener('click',function(){
+        var n=like.querySelector('.num');
+        var base=parseInt(like.getAttribute('data-count'),10);
+        if(like.classList.contains('liked')){
+          like.classList.remove('liked');
+          like.childNodes[0].nodeValue='👍 有用 ';
+          n.textContent=base;
+        }else{
+          like.classList.add('liked');
+          like.childNodes[0].nodeValue='👍 已点赞 ';
+          n.textContent=base+1;
+          showToast('已标记为有用，感谢反馈');
+        }
+      });
+    }
+    var save=c.querySelector('.save');
+    if(save){
+      save.addEventListener('click',function(){
+        var on=save.classList.toggle('saved');
+        save.textContent=on?'★ 已收藏':'☆ 收藏';
+        showToast(on?'方案已收藏':'已取消收藏');
+      });
+    }
+  });
+
+  /* FAQ accordion */
+  [].slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn=item.querySelector('.faq-q');
+    btn.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* Modal */
+  var modal=document.getElementById('modal'),form=document.getElementById('contactForm'),thanks=document.getElementById('thanksBox');
+  function openModal(){
+    modal.classList.add('show');thanks.classList.remove('show');form.style.display='';
+    var f=document.getElementById('fName'); if(f) setTimeout(function(){f.focus();},80);
+  }
+  function closeModal(){modal.classList.remove('show');}
+  [].slice.call(document.querySelectorAll('[data-open-modal]')).forEach(function(b){
+    b.addEventListener('click',openModal);
+  });
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal) closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&modal.classList.contains('show')) closeModal();});
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    form.style.display='none';
+    thanks.classList.add('show');
+    showToast('需求已提交');
+  });
+
+  /* Copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本页链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');t.value=url;document.body.appendChild(t);
+      t.select();try{document.execCommand('copy');showToast('本页链接已复制');}catch(err){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>

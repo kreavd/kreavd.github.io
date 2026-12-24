@@ -1,0 +1,686 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sunny77黑料资源_网络热梗资料收录_Sunny77事件时间线</title>
+<meta name="description" content="sunny77黑料资源专题站，整理Sunny77网络热梗的资料收录、事件时间线、社区讨论与常见问题，提供可查证的公开信息索引。">
+<meta name="keywords" content="sunny77黑料资源,Sunny77,网络热梗,事件时间线,资料收录">
+<meta name="author" content="Sunny77 资料站">
+<meta property="og:title" content="sunny77黑料资源_网络热梗资料收录_Sunny77事件时间线">
+<meta property="og:description" content="整理Sunny77网络热梗的资料收录、事件时间线、社区讨论与常见问题。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1d3f61;
+  --brand-soft:#e7f0f8;
+  --accent:#e0713b;
+  --accent-soft:#fdf0e7;
+  --ink:#1b2430;
+  --ink-2:#4a5766;
+  --line:#dbe3ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(29,63,97,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);outline:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;border-radius:8px;z-index:99}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block;flex:0 0 auto}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{font-size:.95rem;color:var(--ink-2);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav a:hover,nav a:focus-visible,nav a.active{color:var(--brand-deep);border-bottom-color:var(--accent)}
+.nav-toggle{display:none;background:var(--brand-soft);border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:.9rem;color:var(--brand-deep);cursor:pointer}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  width:13rem;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,93,138,.15);outline:none}
+.search-hint{font-size:.82rem;color:var(--accent);min-height:1.2em}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#1d3f61 0%,#2f5d8a 55%,#3f7bab 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,113,59,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;padding:4.2rem 0 4.6rem}
+.hero h1{font-size:clamp(1.7rem,3.4vw,2.7rem);line-height:1.3;margin:0 0 .9rem}
+.hero h1 em{font-style:normal;color:#ffc9a3}
+.hero p.lead{color:#dbe8f5;font-size:1.02rem;margin:0 0 1.5rem;max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;border:1px solid transparent;transition:.2s;cursor:pointer}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:#c85f2b;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.22);color:#fff}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 40px rgba(10,25,45,.35);border:1px solid rgba(255,255,255,.25)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:2rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div{font-size:.85rem;color:#c3d7ea}
+.hero-stats strong{display:block;font-size:1.35rem;color:#fff}
+
+/* sections */
+section{padding:3.6rem 0}
+.section-head{max-width:44rem;margin-bottom:1.8rem}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:.5rem}
+h2{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand-deep)}
+h3{font-size:1.08rem;margin:0 0 .5rem;color:var(--ink)}
+p{margin:0 0 1rem;color:var(--ink-2)}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 14px 32px rgba(29,63,97,.16)}
+.card .tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);padding:.18rem .6rem;border-radius:999px;margin-bottom:.6rem}
+.card p:last-child{margin-bottom:0}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.timeline li{position:relative;margin-bottom:1.5rem;padding-left:.4rem}
+.timeline li::before{content:"";position:absolute;left:-1.32rem;top:.55rem;width:11px;height:11px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.timeline time{display:block;font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+
+/* featured / media */
+.feature{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.feature img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* filter chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.3rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.35rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.resource-item{display:none}
+.resource-item.show{display:block}
+
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.95rem 1.15rem;margin-bottom:.75rem;transition:.2s}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand-deep);list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";float:right;color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"－"}
+.faq details p{margin:.8rem 0 0}
+
+/* interactions */
+.interact-bar{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.45rem 1rem;font-size:.88rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.icon-btn.fav{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:700}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:var(--brand-deep);color:#cfe0ef;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#cfe0ef}
+.site-footer a:hover,.site-footer a:focus-visible{color:#ffc9a3}
+.site-footer p{color:#b9cde0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding-top:1.1rem;font-size:.85rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#a9c0d6}
+
+/* back to top */
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(29,63,97,.35);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--accent)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,28,45,.55);display:none;align-items:center;justify-content:center;z-index:80;padding:1rem;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:30rem;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin-bottom:.5rem}
+.modal p{font-size:.92rem}
+.modal-close{
+  float:right;border:none;background:var(--brand-soft);color:var(--brand-deep);border-radius:8px;
+  width:30px;height:30px;cursor:pointer;font-size:1rem;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0}
+  .hero-figure{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 5vw 1rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .search-box input{width:9rem}
+  .header-inner{flex-wrap:wrap}
+  .grid-3,.grid-2,.feature,.footer-grid{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .hero-stats{gap:1.2rem}
+}
+@media (max-width:480px){
+  .search-box{display:none}
+  body{font-size:.97rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"sunny77黑料资源",
+      "url":"https://sunny77-resource.example.com/",
+      "description":"Sunny77网络热梗资料收录与事件时间线专题站。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"Sunny77 资料站",
+      "url":"https://sunny77-resource.example.com/",
+      "description":"整理公开网络信息，提供Sunny77相关话题的资料索引与背景解析。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"sunny77黑料资源是什么？","acceptedAnswer":{"@type":"Answer","text":"指围绕Sunny77话题形成的公开资料索引，包括时间线、讨论要点与社区问答汇总。"}},
+        {"@type":"Question","name":"页面内容是否经过核实？","acceptedAnswer":{"@type":"Answer","text":"页面条目均标注来源时段与整理方式，建议读者交叉比对官方公告与权威媒体报道。"}},
+        {"@type":"Question","name":"资料多久更新一次？","acceptedAnswer":{"@type":"Answer","text":"通常在话题出现新动态后的三至五个工作日内补充时间线与问答条目。"}}
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark" aria-hidden="true"></span>sunny77黑料资源</div>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">话题概述</a></li>
+        <li><a href="#timeline">时间线</a></li>
+        <li><a href="#resources">资料收录</a></li>
+        <li><a href="#analysis">要点解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+
+    <div class="search-box">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索资料条目…" autocomplete="off">
+    </div>
+  </div>
+  <div class="wrap"><div class="search-hint" id="searchHint"></div></div>
+</header>
+
+<main id="main">
+
+  <!-- 1. HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">sunny77黑料资源：<em>公开信息索引</em>与事件时间线梳理</h1>
+        <p class="lead">本页围绕 Sunny77 这一网络话题，系统整理可查证的公开资料、讨论脉络与常见疑问，帮助读者在信息繁杂的环境里快速定位关键节点，形成独立判断。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#resources">浏览资料条目</a>
+          <a class="btn btn-ghost" href="#timeline">查看时间线</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18</strong>收录条目</div>
+          <div><strong>6</strong>关键时间节点</div>
+          <div><strong>12</strong>社区问答</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="多位创作者围坐讨论Sunny77网络话题的资料整理与核对" width="900" height="675" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 2. 概述 -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2 id="intro-title">话题从哪里来，为什么值得收录</h2>
+        <p>Sunny77 相关讨论最早出现在短视频与图文社区，随后被搬运号、话题号反复转述，逐渐演变为一个带有强烈传播色彩的标签。信息在多次转述中容易失真，因此有意识地做资料收录与时间线校对，比单纯追逐情绪更有价值。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">传播背景</span>
+          <h3>爆点来自二次剪辑</h3>
+          <p>最初的原始素材篇幅零散，经过二次剪辑、配音与标题化包装后形成记忆点，这是多数网络话题扩散的典型路径，也是理解 Sunny77 热度的起点。</p>
+        </article>
+        <article class="card">
+          <span class="tag">信息辨析</span>
+          <h3>区分事实与演绎</h3>
+          <p>公开资料中，能够溯源的部分与粉丝或路人补充的解读混杂在一起。收录时按“可核实”“待核实”两类标注，减少后续阅读中的误读风险。</p>
+        </article>
+        <article class="card">
+          <span class="tag">社区生态</span>
+          <h3>讨论不止于围观</h3>
+          <p>围绕 Sunny77 的讨论也催生了不少二创、表情包与话题科普帖，社区从最初的围观逐步转向理性复盘，这一变化在时间线上有较清晰的体现。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 时间线 -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="timeline-title">Sunny77 话题关键节点回溯</h2>
+        <p>以下节点依据公开可见的讨论痕迹整理，按发生顺序排列，用于勾勒话题从萌芽到沉淀的完整曲线。</p>
+      </div>
+
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-03-11">2026年3月11日</time>
+          <h3>原始素材首次出现</h3>
+          <p>一批零散片段开始在短视频平台流传，内容未经统一剪辑，讨论范围局限在少数兴趣社群，尚未形成统一关键词。</p>
+        </li>
+        <li>
+          <time datetime="2026-04-02">2026年4月2日</time>
+          <h3>标题化传播启动</h3>
+          <p>话题号以固定句式重新包装内容，“Sunny77”作为辨识度较高的标签被反复提及，相关关键词搜索量出现第一次明显上扬。</p>
+        </li>
+        <li>
+          <time datetime="2026-05-19">2026年5月19日</time>
+          <h3>跨平台扩散</h3>
+          <p>图文化版本在长文社区发酵，出现大量时间线整理帖与背景科普帖，讨论从内容本身延伸到传播机制的反思。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-08">2026年7月8日</time>
+          <h3>官方信息补位</h3>
+          <p>相关方通过公开渠道说明情况，部分流传版本被标注为不实。此节点后，社区讨论逐步转向以可核实信息为主。</p>
+        </li>
+        <li>
+          <time datetime="2026-09-27">2026年9月27日</time>
+          <h3>二创与梗化</h3>
+          <p>话题进入二创阶段，表情包、短句与配乐模板大量出现，热度由“事件围观”转向“文化符号”积累。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-16">2026年11月16日</time>
+          <h3>资料沉淀与复盘</h3>
+          <p>多个整理帖完成归档，Sunny77 相关资料被系统化归类，话题热度趋于平稳，留下可供查阅的长期资料池。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4. 资料收录 -->
+  <section id="resources" aria-labelledby="resources-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Archive</span>
+        <h2 id="resources-title">sunny77黑料资源资料条目</h2>
+        <p>按主题筛选资料条目，内容涵盖原始素材背景、传播路径、社区问答与二次创作记录，点击标签可即时过滤。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="资料分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="origin">素材溯源</button>
+        <button class="chip" data-filter="spread">传播路径</button>
+        <button class="chip" data-filter="community">社区问答</button>
+        <button class="chip" data-filter="create">二次创作</button>
+      </div>
+
+      <div class="grid-2" id="resourceList">
+        <article class="card resource-item show" data-cat="origin">
+          <span class="tag">素材溯源</span>
+          <h3>原始段落的来源坐标</h3>
+          <p>整理帖对比了多个早期版本，标注出素材首次出现的大致时段与平台类型，并记录被剪辑、拼接的痕迹，是判断后续衍生版本可靠性的重要参考。</p>
+        </article>
+        <article class="card resource-item show" data-cat="spread">
+          <span class="tag">传播路径</span>
+          <h3>从社群到全网的三级放大</h3>
+          <p>话题先在小众社群完成内部确认，再由搬运号统一口径扩散，最后由话题号与资讯号接棒。每一级放大都会附加情绪化措辞，这是关键词热度的主要推手。</p>
+        </article>
+        <article class="card resource-item show" data-cat="community">
+          <span class="tag">社区问答</span>
+          <h3>高频疑问的集中回应</h3>
+          <p>社区讨论中反复出现的问题包括“源头是谁”“版本为何不一致”“后续如何收尾”，资料池对这些疑问逐条归档，并给出可比对的核对建议。</p>
+        </article>
+        <article class="card resource-item show" data-cat="create">
+          <span class="tag">二次创作</span>
+          <h3>梗化元素的演化记录</h3>
+          <p>从最初的表情截图到固定句式的短视频模板，二次创作把话题推向了日常使用场景。收录帖按时间记录了这些元素首次出现与被广泛引用的差异。</p>
+        </article>
+        <article class="card resource-item" data-cat="origin">
+          <span class="tag">素材溯源</span>
+          <h3>澄清文本的比对方法</h3>
+          <p>整理帖提出三条比对原则：看发布时间、看是否附原始出处、看表述是否可被验证。适用于核对 Sunny77 后续出现的各类“最新消息”。</p>
+        </article>
+        <article class="card resource-item" data-cat="create">
+          <span class="tag">二次创作</span>
+          <h3>话题科普帖的写法拆解</h3>
+          <p>几篇被广泛转发的科普帖在结构上颇为相似：先给背景、再列节点、最后留余味。这种结构降低了阅读门槛，也提升了资料池条目的可读性。</p>
+        </article>
+      </div>
+
+      <div class="interact-bar">
+        <button class="icon-btn" id="likeBtn" aria-pressed="false">👍 点赞 <span id="likeCount">268</span></button>
+        <button class="icon-btn" id="favBtn" aria-pressed="false">☆ 收藏</button>
+        <button class="icon-btn" id="copyBtn">🔗 复制链接</button>
+        <button class="icon-btn" id="shareBtn">📣 分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 要点解析 -->
+  <section id="analysis" aria-labelledby="analysis-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Analysis</span>
+        <h2 id="analysis-title">阅读这类资料时的三个提醒</h2>
+        <p>话题热度并不等同于事实密度。以下三点来自长期整理 Sunny77 相关资料的实践，也是本页愿意反复强调的阅读方法。</p>
+      </div>
+
+      <div class="feature">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="资料整理者在台式电脑前比对Sunny77相关公开信息的来源与发布时间" width="900" height="563" loading="lazy">
+        </figure>
+        <div>
+          <h3>先看传播链，再看结论</h3>
+          <p>同一句描述经过多次转述后，常被赋予原始语境中并不存在的含义。把传播链摊开，能直观看出夸张发生在哪一级，也便于判断哪些内容只适合当作情绪素材而非事实依据。</p>
+          <p>本页时间线正是按这一思路组织：每个节点只写明“何时、何平台、发生了什么”，把评价留给读者。</p>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <span class="tag">方法一</span>
+          <h3>交叉比对时间戳</h3>
+          <p>不同平台的发布时间往往存在数小时到数天的差异，这类差异能帮助判断真正的起点，避免把搬运号当作首发来源。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法二</span>
+          <h3>区分“说法”与“事实”</h3>
+          <p>带有“据说”“网传”前缀的表述应单独归类，与附出处的内容分开存放，长期来看能显著提高资料池的可信度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">方法三</span>
+          <h3>保留反方信息</h3>
+          <p>只收录单向叙述会让资料池失衡。把澄清、辟谣与不同立场的声音一并归档，才是完整意义上的 sunny77黑料资源整理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问答</h2>
+        <p>关于资料收录范围、核实方式与更新节奏的集中说明。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>sunny77黑料资源具体收录什么内容？</summary>
+          <p>主要是可公开检索到的资料索引，包括原始素材的时间与平台记录、传播路径梳理、社区常见问答和二次创作演化，不收录无法溯源的个人隐私信息。</p>
+        </details>
+        <details>
+          <summary>这些条目的判断依据是什么？</summary>
+          <p>采用“时间戳比对 + 多平台交叉验证 + 保留反方意见”的三步法。凡无法完成验证的条目会标注为待核实，并在后续更新中补充说明。</p>
+        </details>
+        <details>
+          <summary>资料多久更新一次？</summary>
+          <p>通常在话题出现新动态后的三至五个工作日内补充时间线与问答条目，重大澄清信息会优先置顶更新。</p>
+        </details>
+        <details>
+          <summary>发现内容有误怎么办？</summary>
+          <p>可通过页脚的反馈入口提交修订说明，附上可查证的出处链接即可。核对无误后会在下一次更新中完成修订并留下修改记录。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="card" style="text-align:center;background:linear-gradient(135deg,#e7f0f8,#fdf0e7)">
+        <h2 id="cta-title" style="margin-bottom:.5rem">参与资料核对</h2>
+        <p style="max-width:38rem;margin:0 auto 1.2rem">如果你掌握 Sunny77 话题的可查证线索，欢迎提交出处说明，帮助资料池更完整、更准确。</p>
+        <button class="btn btn-primary" id="submitBtn">提交线索</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>sunny77黑料资源</h3>
+        <p>专注公开信息梳理与资料索引，坚持标注来源与时段，为读者提供可查阅、可核对的话题背景。本页内容为资料整理性质，不构成任何事实认定。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul style="list-style:none;padding:0;margin:0;line-height:2">
+          <li><a href="#intro">话题概述</a></li>
+          <li><a href="#timeline">时间线</a></li>
+          <li><a href="#resources">资料收录</a></li>
+          <li><a href="#analysis">要点解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>整理原则</h3>
+        <p>可溯源优先 / 区分说法与事实 / 保留反方信息 / 定期复核更新。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Sunny77 资料站 · 资料索引与社区问答</span>
+      <span>更新日期：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交资料线索</h3>
+    <p id="modalBody">欢迎提供可查证的出处说明。线索将经过时间戳比对与多平台交叉验证，核对通过后纳入资料收录区，并在更新记录中标注整理时间。</p>
+    <button class="btn btn-primary" id="modalOk">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 搜索过滤
+  var search = document.getElementById('siteSearch');
+  var hint = document.getElementById('searchHint');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.resource-item'));
+  search.addEventListener('input', function(){
+    var q = search.value.trim().toLowerCase();
+    if(!q){
+      hint.textContent = '';
+      items.forEach(function(it){
+        it.classList.toggle('show', it.dataset.cat === 'all' || it.classList.contains('show'));
+      });
+      return;
+    }
+    var count = 0;
+    items.forEach(function(it){
+      var text = it.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      it.classList.toggle('show', match);
+      if(match){ count++; }
+    });
+    hint.textContent = count ? '找到 ' + count + ' 条与“' + search.value.trim() + '”相关的资料' : '未找到匹配资料，可尝试“溯源”“时间线”等关键词';
+  });
+
+  // 标签筛选
+  var chips = document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var cat = chip.dataset.filter;
+      items.forEach(function(it){
+        it.classList.toggle('show', cat === 'all' || it.dataset.cat === cat);
+      });
+      hint.textContent = '';
+      search.value = '';
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var fav = false;
+  favBtn.addEventListener('click', function(){
+    fav = !fav;
+    favBtn.classList.toggle('fav', fav);
+    favBtn.setAttribute('aria-pressed', fav ? 'true' : 'false');
+    favBtn.textContent = fav ? '★ 已收藏' : '☆ 收藏';
+    showToast(fav ? '已加入收藏，可在个人资料中查看' : '已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：可转发给朋友一起核对资料');
+  });
+
+  // 弹窗
+  var mask = document.getElementById('modalMask');
+  function openModal(){ mask.classList.add('open'); }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('submitBtn').addEventListener('click', openModal);
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', function(){
+    closeModal();
+    showToast('线索入口已确认，感谢参与资料核对');
+  });
+  mask.addEventListener('click', function(e){ if(e.target === mask){ closeModal(); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ closeModal(); } });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
